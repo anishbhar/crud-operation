@@ -1,0 +1,141 @@
+/* ═══ HORROR THEME CSS ═══ */
+
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Special+Elite&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Special Elite', serif;
+}
+
+body {
+  background-color: #080303;
+  background-image:
+    radial-gradient(ellipse at top, #1a0505 0%, #080303 60%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.main {
+  width: 100%;
+  max-width: 700px;
+  background: #0e0606;
+  border: 1px solid #3a0a0a;
+  padding: 30px;
+  border-radius: 2px;
+  box-shadow: 0 0 40px rgba(139,0,0,0.2),
+              inset 0 0 60px rgba(0,0,0,0.6);
+}
+
+form h3, .main h3 {
+  font-family: 'Creepster', cursive;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #8b0000;
+  font-size: 32px;
+  letter-spacing: 4px;
+  text-shadow: 2px 2px 8px rgba(139,0,0,0.8),
+               0 0 20px rgba(139,0,0,0.3);
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #7a4a4a;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+input {
+  padding: 12px;
+  background: #0a0302;
+  border: 1px solid #4a1010;
+  border-radius: 2px;
+  outline: none;
+  font-size: 15px;
+  color: #cc8888;
+  font-family: 'Special Elite', serif;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #4a2a2a;
+  font-style: italic;
+}
+
+input:focus {
+  border-color: #8b0000;
+  box-shadow: 0 0 10px rgba(139,0,0,0.3);
+  color: #e8a0a0;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #5a0000;
+  border-radius: 2px;
+  background: #1a0505;
+  color: #cc3333;
+  font-family: 'Creepster', cursive;
+  font-size: 18px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #8b0000;
+  color: #ffe0e0;
+  box-shadow: 0 0 15px rgba(139,0,0,0.5);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border: 1px solid #2a0808;
+}
+
+thead {
+  background: #1a0303;
+}
+
+th {
+  padding: 12px;
+  text-align: center;
+  color: #cc4444;
+  font-family: 'Special Elite', serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 11px;
+  border-bottom: 1px solid #3a0a0a;
+}
+
+td {
+  padding: 11px;
+  text-align: center;
+  color: #7a5a5a;
+  border-bottom: 1px solid #1a0505;
+}
+
+tbody tr:nth-child(even) {
+  background: #0c0303;
+}
+
+tbody tr:hover {
+  background: #180505;
+  color: #cc6666;
+  transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+  .main { padding: 20px; }
+  form h3, .main h3 { font-size: 24px; }
+  th, td { padding: 8px; font-size: 13px; }
+  input, button { font-size: 13px; }
+}
